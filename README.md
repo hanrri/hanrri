@@ -1,31 +1,28 @@
 <div align="center">
-  <img src="./assets/banner.svg" alt="hanrri — Return by Death Banner" width="100%" />
+  <img src="./assets/banner.jpg" alt="hanrri — Re:Zero Banner" width="100%" />
 </div>
 
 <div align="center">
-  <a href="https://github.com/hanrri">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=1200&color=C084FC&center=true&vCenter=true&width=700&lines=I+will+debug+this...+even+if+it+takes+Return+by+Death.;Competitive+Programming+%E2%80%A2+Linux+%E2%80%A2+Homelab;Anime%2C+Manga%2C+Light+Novels+%26+Chess+enthusiast." alt="Typing SVG" />
-  </a>
+  <a href="https://github.com/hanrri"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1200&color=C084FC&center=true&vCenter=true&width=620&lines=Competitive+Programming+%E2%80%A2+Linux+%E2%80%A2+Homelab;Arch+Linux+%E2%80%A2+Self-Hosting+%E2%80%A2+Chess;Anime%2C+Manga+%26+Light+Novels+(Re%3AZero)" alt="Typing SVG" /></a>
 </div>
 
 ---
 
-### 🕯️ About Me
+### About Me
 
-<img align="right" src="./assets/rbd-emblem.svg" alt="Return by Death Sigil" width="175" />
+<img align="right" src="./assets/rezero-art.jpg" alt="Re:Zero — Witch's Miasma" width="180" />
 
-Hey! I'm **hanrri** — a tech enthusiast who enjoys solving hard problems, tinkering with systems, and diving deep into good stories.
+Hi, I'm **hanrri**.
 
-- ⚔️ **Competitive Programming** — always grinding algorithms, data structures, and problem solving.
-- 🐧 **Linux & Self-Hosting** — running **Arch Linux** and building out my own homelab.
-- ♟️ **Chess & Reading** — sharpening strategy on the board and getting lost in books.
-- 📖 **Anime, Manga & Light Novels** — huge **Re:Zero** fan (*"Every failed build is just another checkpoint."*).
+- **Programming:** Competitive programming, systems & software development
+- **Tech:** Arch Linux, homelab & self-hosting
+- **Hobbies:** Chess, reading, anime, manga & light novels (*Re:Zero* in particular)
 
 <br clear="right" />
 
 ---
 
-### 🔮 Tech Stack
+### Tech Stack
 
 <div align="center">
 
@@ -44,7 +41,7 @@ Hey! I'm **hanrri** — a tech enthusiast who enjoys solving hard problems, tink
 
 ---
 
-### 📊 GitHub Stats
+### GitHub Stats
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=hanrri&show_icons=true&hide_border=false&bg_color=0D0A14&title_color=C084FC&icon_color=F97316&text_color=E2E8F0&border_color=4C1D95" alt="hanrri's GitHub Stats" />
@@ -57,7 +54,7 @@ Hey! I'm **hanrri** — a tech enthusiast who enjoys solving hard problems, tink
 
 ---
 
-### 🐍 Contribution Snake
+### Contribution Snake
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/hanrri/hanrri/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" width="100%" />
@@ -65,22 +62,16 @@ Hey! I'm **hanrri** — a tech enthusiast who enjoys solving hard problems, tink
 
 ---
 
-### 📬 Connect
+### Connect
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/hanrrikleber/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-120D1D?style=for-the-badge&logo=linkedin&logoColor=C084FC" alt="LinkedIn" />
-  </a>
-  <a href="https://www.instagram.com/hanrrikleber/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-120D1D?style=for-the-badge&logo=instagram&logoColor=F97316" alt="Instagram" />
-  </a>
-  <a href="mailto:hanrriklebersilva@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-120D1D?style=for-the-badge&logo=gmail&logoColor=EF4444" alt="Email" />
-  </a>
+  <a href="https://www.linkedin.com/in/hanrrikleber/" target="_blank"><img src="./assets/badge-linkedin.svg" alt="LinkedIn" height="28" /></a>&nbsp;
+  <a href="https://www.instagram.com/hanrrikleber/" target="_blank"><img src="https://img.shields.io/badge/Instagram-120D1D?style=for-the-badge&logo=instagram&logoColor=F97316" alt="Instagram" height="28" /></a>&nbsp;
+  <a href="mailto:hanrriklebersilva@gmail.com"><img src="https://img.shields.io/badge/Gmail-120D1D?style=for-the-badge&logo=gmail&logoColor=EF4444" alt="Gmail" height="28" /></a>
 </div>
 
 <br />
 
 <div align="center">
-  <sub><i>"I have no strength, but I want it all. I have no knowledge, but all I do is dream."</i> — <b>死に戻り</b></sub>
+  <sub><i>"I have no strength, but I want it all. I have no knowledge, but all I do is dream."</i> — <b>Natsuki Subaru</b></sub>
 </div>
