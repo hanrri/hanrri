@@ -11,13 +11,9 @@
 
 ### About Me
 
-<img align="right" src="./assets/shaula.png" alt="Shaula — Re:Zero" width="145" />
-
 Hi, I'm **hanrri** — a developer passionate about algorithms, systems, Linux environments, and building practical, well-structured software.
 
 I work across multiple stacks — from low-level **C/C++** and **Go** to **Python**, **Java**, and **TypeScript/React** — combining competitive programming fundamentals with hands-on infrastructure and full-stack development.
-
-<br clear="right" />
 
 | Core Competencies | Focus & Beyond Code |
 | :--- | :--- |
