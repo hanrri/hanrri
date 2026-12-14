@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" width="900" height="250">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09060f"/>
+      <stop offset="50%" stop-color="#130b24"/>
+      <stop offset="100%" stop-color="#0b0714"/>
+    </linearGradient>
+
+    <radialGradient id="miasmaLeft" cx="20%" cy="55%" r="48%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.38"/>
+      <stop offset="55%" stop-color="#4c1d95" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#09060f" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="miasmaRight" cx="82%" cy="42%" r="45%">
+      <stop offset="0%" stop-color="#dc2626" stop-opacity="0.24"/>
+      <stop offset="45%" stop-color="#f97316" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#09060f" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="55%" stop-color="#e9d5ff"/>
+      <stop offset="100%" stop-color="#fdba74"/>
+    </linearGradient>
+
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#a855f7" stop-opacity="0.9"/>
+      <stop offset="65%" stop-color="#f97316" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#dc2626" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#3b1d5e" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#f97316" stop-opacity="0.65"/>
+    </linearGradient>
+
+    <filter id="glowPurple" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="softBlur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#a855f7" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+
+    <clipPath id="roundedClip">
+      <rect x="2" y="2" width="896" height="246" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .pulse-slow {
+      animation: pulseSlow 6s ease-in-out infinite;
+      transform-origin: center;
+    }
+    .pulse-fast {
+      animation: pulseFast 3.8s ease-in-out infinite;
+      transform-origin: center;
+    }
+    .float-1 {
+      animation: floatUp 7s ease-in-out infinite;
+    }
+    .float-2 {
+      animation: floatUp 9s ease-in-out infinite 1.5s;
+    }
+    .float-3 {
+      animation: floatUp 6s ease-in-out infinite 3s;
+    }
+    .spin-slow {
+      animation: spinSlow 42s linear infinite;
+      transform-origin: 760px 125px;
+    }
+    .spin-rev {
+      animation: spinRev 28s linear infinite;
+      transform-origin: 760px 125px;
+    }
+    @keyframes pulseSlow {
+      0%, 100% { opacity: 0.72; }
+      50% { opacity: 1; }
+    }
+    @keyframes pulseFast {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 0.95; }
+    }
+    @keyframes floatUp {
+      0%, 100% { transform: translateY(0px); opacity: 0.35; }
+      50% { transform: translateY(-14px); opacity: 0.9; }
+    }
+    @keyframes spinSlow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes spinRev {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+  </style>
+
+  <g clip-path="url(#roundedClip)">
+    <!-- Base dark void -->
+    <rect x="0" y="0" width="900" height="250" fill="url(#bgGrad)"/>
+    <rect x="0" y="0" width="900" height="250" fill="url(#grid)"/>
+
+    <!-- Witch's miasma clouds -->
+    <ellipse class="pulse-slow" cx="185" cy="145" rx="260" ry="135" fill="url(#miasmaLeft)"/>
+    <ellipse class="pulse-slow" cx="745" cy="110" rx="240" ry="130" fill="url(#miasmaRight)"/>
+
+    <!-- Subtle miasma tendrils -->
+    <path d="M -20 215 Q 120 155, 250 195 T 530 185 T 920 220" fill="none" stroke="#7c3aed" stroke-width="2" stroke-opacity="0.22" filter="url(#softBlur)"/>
+    <path d="M -10 45 Q 180 95, 340 55 T 690 75 T 920 35" fill="none" stroke="#a855f7" stroke-width="1.5" stroke-opacity="0.18"/>
+
+    <!-- Background Japanese watermark (Shini Modori - Return by Death) -->
+    <text x="52" y="218" fill="#a855f7" fill-opacity="0.07" font-family="'Segoe UI', 'Hiragino Sans', sans-serif" font-size="78" font-weight="800" letter-spacing="10">死に戻り</text>
+
+    <!-- Arcane Return by Death seal on the right -->
+    <g opacity="0.88">
+      <circle cx="760" cy="125" r="76" fill="none" stroke="#7c3aed" stroke-opacity="0.32" stroke-width="1.2" stroke-dasharray="6 6" class="spin-slow"/>
+      <circle cx="760" cy="125" r="58" fill="none" stroke="#f97316" stroke-opacity="0.35" stroke-width="1.2" stroke-dasharray="14 8 3 8" class="spin-rev"/>
+      <circle cx="760" cy="125" r="40" fill="none" stroke="#a855f7" stroke-opacity="0.45" stroke-width="1"/>
+      <!-- Diamond geometry -->
+      <polygon points="760,72 813,125 760,178 707,125" fill="none" stroke="#c084fc" stroke-opacity="0.28" stroke-width="1"/>
+      <polygon points="760,86 799,125 760,164 721,125" fill="none" stroke="#ef4444" stroke-opacity="0.32" stroke-width="1"/>
+      <!-- Glowing core -->
+      <circle cx="760" cy="125" r="14" fill="#7c3aed" fill-opacity="0.25" filter="url(#glowPurple)" class="pulse-fast"/>
+      <circle cx="760" cy="125" r="5.5" fill="#f97316" class="pulse-fast"/>
+      <circle cx="760" cy="125" r="2.2" fill="#fff7ed"/>
+    </g>
+
+    <!-- Floating miasma embers -->
+    <circle class="float-1" cx="120" cy="68" r="2.2" fill="#c084fc"/>
+    <circle class="float-2" cx="290" cy="195" r="1.8" fill="#f97316"/>
+    <circle class="float-3" cx="470" cy="58" r="2.4" fill="#a855f7"/>
+    <circle class="float-1" cx="615" cy="182" r="2" fill="#ef4444"/>
+    <circle class="float-2" cx="675" cy="62" r="1.6" fill="#fdba74"/>
+    <circle class="float-3" cx="845" cy="198" r="2.2" fill="#c084fc"/>
+    <circle class="float-1" cx="545" cy="135" r="1.5" fill="#f97316"/>
+
+    <!-- Top-left status tag -->
+    <rect x="54" y="38" width="228" height="24" rx="12" fill="#1b1130" stroke="#7c3aed" stroke-opacity="0.5" stroke-width="1"/>
+    <circle cx="70" cy="50" r="3.5" fill="#ef4444" class="pulse-fast"/>
+    <text x="83" y="54" fill="#d8b4fe" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-size="11" letter-spacing="1.8">CHECKPOINT :: SAVED</text>
+
+    <!-- Main Name -->
+    <text x="54" y="132" fill="url(#titleGrad)" font-family="'Segoe UI', Ubuntu, -apple-system, sans-serif" font-size="64" font-weight="800" letter-spacing="2" filter="url(#glowPurple)">hanrri</text>
+
+    <!-- Divider line -->
+    <rect x="54" y="150" width="440" height="2" fill="url(#accentLine)" rx="1"/>
+
+    <!-- Subtitle -->
+    <text x="54" y="180" fill="#cbd5e1" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-size="14" letter-spacing="1.6">RETURN BY DEATH  <tspan fill="#f97316">//</tspan>  COMPILE · FAIL · RETRY</text>
+
+    <!-- Subtle flavor line -->
+    <text x="54" y="206" fill="#94a3b8" font-family="'Segoe UI', Ubuntu, -apple-system, sans-serif" font-size="12.5" letter-spacing="0.6">Competitive Programming  •  Linux &amp; Homelab  •  Re:Zero Enthusiast</text>
+
+    <!-- Corner brackets -->
+    <path d="M 18 32 L 18 18 L 32 18" fill="none" stroke="#a855f7" stroke-width="2" stroke-opacity="0.7"/>
+    <path d="M 868 18 L 882 18 L 882 32" fill="none" stroke="#f97316" stroke-width="2" stroke-opacity="0.7"/>
+    <path d="M 18 218 L 18 232 L 32 232" fill="none" stroke="#a855f7" stroke-width="2" stroke-opacity="0.7"/>
+    <path d="M 868 232 L 882 232 L 882 218" fill="none" stroke="#ef4444" stroke-width="2" stroke-opacity="0.7"/>
+  </g>
+
+  <!-- Outer border -->
+  <rect x="2" y="2" width="896" height="246" rx="16" fill="none" stroke="url(#borderGrad)" stroke-width="1.5"/>
+</svg>

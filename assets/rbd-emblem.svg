@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="220" height="220">
+  <defs>
+    <radialGradient id="coreBg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2e1065" stop-opacity="0.85"/>
+      <stop offset="65%" stop-color="#130b24" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#09060f" stop-opacity="1"/>
+    </radialGradient>
+    <radialGradient id="eyeGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f97316" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#dc2626" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .rot-cw {
+      animation: rotCw 30s linear infinite;
+      transform-origin: 110px 110px;
+    }
+    .rot-ccw {
+      animation: rotCcw 20s linear infinite;
+      transform-origin: 110px 110px;
+    }
+    .breath {
+      animation: breath 3.5s ease-in-out infinite;
+      transform-origin: 110px 110px;
+    }
+    @keyframes rotCw {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes rotCcw {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+    @keyframes breath {
+      0%, 100% { transform: scale(0.95); opacity: 0.78; }
+      50% { transform: scale(1.06); opacity: 1; }
+    }
+  </style>
+
+  <!-- Card background -->
+  <rect x="4" y="4" width="212" height="212" rx="18" fill="url(#coreBg)" stroke="#7c3aed" stroke-opacity="0.45" stroke-width="1.5"/>
+
+  <!-- Rotating rings -->
+  <circle cx="110" cy="110" r="82" fill="none" stroke="#7c3aed" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="5 5" class="rot-cw"/>
+  <circle cx="110" cy="110" r="66" fill="none" stroke="#f97316" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="12 6 2 6" class="rot-ccw"/>
+  <circle cx="110" cy="110" r="48" fill="none" stroke="#c084fc" stroke-opacity="0.35" stroke-width="1"/>
+
+  <!-- Star / sigil geometry -->
+  <polygon points="110,44 126,94 176,110 126,126 110,176 94,126 44,110 94,94" fill="none" stroke="#a855f7" stroke-opacity="0.42" stroke-width="1.1" class="rot-cw"/>
+
+  <!-- Center witch's aura -->
+  <circle cx="110" cy="110" r="28" fill="url(#eyeGlow)" class="breath" filter="url(#glow)"/>
+  <circle cx="110" cy="110" r="10" fill="#130b24" stroke="#f97316" stroke-width="2"/>
+  <circle cx="110" cy="110" r="3.5" fill="#fef3c7"/>
+
+  <!-- Top & bottom micro labels -->
+  <text x="110" y="24" text-anchor="middle" fill="#c084fc" fill-opacity="0.85" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="9.5" letter-spacing="2.2">RE:ZERO</text>
+  <text x="110" y="203" text-anchor="middle" fill="#fdba74" fill-opacity="0.85" font-family="'Segoe UI', 'Hiragino Sans', sans-serif" font-size="11" letter-spacing="3">死に戻り</text>
+</svg>
