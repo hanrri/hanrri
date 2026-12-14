@@ -1,6 +1,6 @@
 <div align="center">
-  <h1>hanrri</h1>
-  <a href="https://github.com/hanrri"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1200&color=C084FC&center=true&vCenter=true&width=600&lines=Competitive+Programming+%E2%80%A2+Linux+%E2%80%A2+Homelab;Arch+Linux+%E2%80%A2+Self-Hosting+%E2%80%A2+Chess;Anime%2C+Manga+%26+Light+Novels+(Re%3AZero)" alt="Typing SVG" /></a>
+  <img src="./assets/header-cor-leonis.svg" alt="hanrri — Cor Leonis" width="100%" />
+  <a href="https://github.com/hanrri"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3000&pause=1200&color=C084FC&center=true&vCenter=true&width=580&lines=Competitive+Programming+%E2%80%A2+Linux+%E2%80%A2+Homelab;Arch+Linux+%E2%80%A2+Self-Hosting+%E2%80%A2+Chess;Anime%2C+Manga+%26+Light+Novels" alt="Typing SVG" /></a>
 </div>
 
 ---
@@ -11,7 +11,7 @@ Hi, I'm **hanrri**.
 
 - **Programming:** Competitive programming, systems & software development
 - **Tech:** Arch Linux, homelab & self-hosting
-- **Hobbies:** Chess, reading, anime, manga & light novels (*Re:Zero* in particular)
+- **Hobbies:** Chess, reading, anime, manga & light novels
 
 ---
 
@@ -37,13 +37,8 @@ Hi, I'm **hanrri**.
 ### GitHub Stats
 
 <div align="center">
-  <img src="./assets/beatrice.png" alt="Beatrice" width="145" />
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=hanrri&show_icons=true&hide_border=true&bg_color=00000000&title_color=C084FC&icon_color=F97316&text_color=E2E8F0&ring_color=A855F7" alt="hanrri's GitHub Stats" />
-</div>
-
-<div align="center">
-  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hanrri&layout=compact&hide_border=true&bg_color=00000000&title_color=C084FC&text_color=E2E8F0" alt="hanrri's Top Languages" />
-  <img src="./assets/rem.png" alt="Rem" width="145" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hanrri&layout=compact&hide_border=true&bg_color=00000000&title_color=C084FC&text_color=E2E8F0" alt="hanrri's Top Languages" />
 </div>
 
 <div align="center">
