@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 24" width="600" height="24">
+  <defs>
+    <linearGradient id="lineL" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0"/>
+      <stop offset="70%" stop-color="#7c3aed" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0.65"/>
+    </linearGradient>
+    <linearGradient id="lineR" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#c084fc" stop-opacity="0.65"/>
+      <stop offset="30%" stop-color="#7c3aed" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Hairline fading dividers -->
+  <line x1="20" y1="12" x2="278" y2="12" stroke="url(#lineL)" stroke-width="1"/>
+  <line x1="322" y1="12" x2="580" y2="12" stroke="url(#lineR)" stroke-width="1"/>
+
+  <!-- Delicate flanking dots (Lesath / Scorpius stinger pair) -->
+  <circle cx="285" cy="12" r="1.2" fill="#a855f7" opacity="0.7"/>
+  <circle cx="315" cy="12" r="1.2" fill="#a855f7" opacity="0.7"/>
+
+  <!-- Shaula Star (crisp 4-point primary + subtle 4-point diagonal) -->
+  <path d="M 300 3.5 L 301.4 10.6 L 308.5 12 L 301.4 13.4 L 300 20.5 L 298.6 13.4 L 291.5 12 L 298.6 10.6 Z" fill="#e9d5ff" opacity="0.92"/>
+  <path d="M 296 8 L 300 11 L 304 8 L 301 12 L 304 16 L 300 13 L 296 16 L 299 12 Z" fill="#c084fc" opacity="0.55"/>
+  <circle cx="300" cy="12" r="1.5" fill="#ffffff"/>
+</svg>
