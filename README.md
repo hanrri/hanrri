@@ -1,17 +1,21 @@
 <div align="center">
-  <img src="./assets/header-cor-leonis.svg" alt="hanrri — Cor Leonis" width="100%" />
-  <a href="https://github.com/hanrri"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3000&pause=1200&color=C084FC&center=true&vCenter=true&width=580&lines=Competitive+Programming+%E2%80%A2+Linux+%E2%80%A2+Homelab;Arch+Linux+%E2%80%A2+Self-Hosting+%E2%80%A2+Chess;Anime%2C+Manga+%26+Light+Novels" alt="Typing SVG" /></a>
+  <img src="./assets/header.png" alt="hanrri" width="100%" />
+  <a href="https://github.com/hanrri"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3000&pause=1200&color=C084FC&center=true&vCenter=true&width=600&lines=Competitive+Programming+%E2%80%A2+Systems+%26+Linux;Software+Development+%E2%80%A2+Homelab+%26+Self-Hosting;Arch+Linux+%E2%80%A2+Chess+%E2%80%A2+Anime%2C+Manga+%26+Light+Novels" alt="Typing SVG" /></a>
 </div>
 
 ---
 
 ### About Me
 
-Hi, I'm **hanrri**.
+Hi, I'm **hanrri** — a developer passionate about algorithms, systems, Linux environments, and building practical, well-structured software.
 
-- **Programming:** Competitive programming, systems & software development
-- **Tech:** Arch Linux, homelab & self-hosting
-- **Hobbies:** Chess, reading, anime, manga & light novels
+I work across multiple stacks — from low-level **C/C++** and **Go** to **Python**, **Java**, and **TypeScript/React** — combining competitive programming fundamentals with hands-on infrastructure and full-stack development.
+
+| Core Competencies | Focus & Beyond Code |
+| :--- | :--- |
+| **Competitive Programming & Algorithms**<br>Data structures, problem solving, and performance-oriented code in C++ and Python. | **Homelab & Self-Hosting**<br>Running personal services, Linux servers, networking, and automation on Arch Linux. |
+| **Software & Web Development**<br>Building applications, APIs, and CLI tools with Python, Go, Java, JavaScript/TypeScript, and React. | **Systems & Tooling**<br>Customizing Linux workflows, Git-based development, and exploring how systems work under the hood. |
+| **Problem Solving & Architecture**<br>Writing clean, maintainable code and breaking down complex technical challenges. | **Offline**<br>Chess, reading, anime, manga, and light novels. |
 
 ---
 
