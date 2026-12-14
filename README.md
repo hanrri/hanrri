@@ -1,24 +1,17 @@
 <div align="center">
-  <img src="./assets/banner.jpg" alt="hanrri — Re:Zero Banner" width="100%" />
-</div>
-
-<div align="center">
-  <a href="https://github.com/hanrri"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1200&color=C084FC&center=true&vCenter=true&width=620&lines=Competitive+Programming+%E2%80%A2+Linux+%E2%80%A2+Homelab;Arch+Linux+%E2%80%A2+Self-Hosting+%E2%80%A2+Chess;Anime%2C+Manga+%26+Light+Novels+(Re%3AZero)" alt="Typing SVG" /></a>
+  <h1>hanrri</h1>
+  <a href="https://github.com/hanrri"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1200&color=C084FC&center=true&vCenter=true&width=600&lines=Competitive+Programming+%E2%80%A2+Linux+%E2%80%A2+Homelab;Arch+Linux+%E2%80%A2+Self-Hosting+%E2%80%A2+Chess;Anime%2C+Manga+%26+Light+Novels+(Re%3AZero)" alt="Typing SVG" /></a>
 </div>
 
 ---
 
 ### About Me
 
-<img align="right" src="./assets/rezero-art.jpg" alt="Re:Zero — Witch's Miasma" width="180" />
-
 Hi, I'm **hanrri**.
 
 - **Programming:** Competitive programming, systems & software development
 - **Tech:** Arch Linux, homelab & self-hosting
 - **Hobbies:** Chess, reading, anime, manga & light novels (*Re:Zero* in particular)
-
-<br clear="right" />
 
 ---
 
@@ -44,12 +37,17 @@ Hi, I'm **hanrri**.
 ### GitHub Stats
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=hanrri&show_icons=true&hide_border=false&bg_color=0D0A14&title_color=C084FC&icon_color=F97316&text_color=E2E8F0&border_color=4C1D95" alt="hanrri's GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hanrri&layout=compact&hide_border=false&bg_color=0D0A14&title_color=C084FC&text_color=E2E8F0&border_color=4C1D95" alt="hanrri's Top Languages" />
+  <img src="./assets/beatrice.png" alt="Beatrice" width="145" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=hanrri&show_icons=true&hide_border=true&bg_color=00000000&title_color=C084FC&icon_color=F97316&text_color=E2E8F0&ring_color=A855F7" alt="hanrri's GitHub Stats" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=hanrri&background=0D0A14&border=4C1D95&stroke=3B1D5E&ring=F97316&fire=EF4444&currStreakNum=F8FAFC&sideNums=E2E8F0&currStreakLabel=C084FC&sideLabels=C084FC&dates=94A3B8" alt="GitHub Streak" />
+  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hanrri&layout=compact&hide_border=true&bg_color=00000000&title_color=C084FC&text_color=E2E8F0" alt="hanrri's Top Languages" />
+  <img src="./assets/rem.png" alt="Rem" width="145" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=hanrri&hide_border=true&background=00000000&stroke=3B1D5E&ring=F97316&fire=EF4444&currStreakNum=F8FAFC&sideNums=E2E8F0&currStreakLabel=C084FC&sideLabels=C084FC&dates=94A3B8" alt="GitHub Streak" />
 </div>
 
 ---
