@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="176" height="24" role="img" aria-label="RE:ZERO | SHAULA">
-  <title>RE:ZERO | SHAULA</title>
-  <rect width="176" height="24" rx="4" fill="#120D1D" stroke="#4C1D95" stroke-opacity="0.55" stroke-width="1"/>
-  <rect x="88" y="1" width="87" height="22" rx="3" fill="#1D1330"/>
-  <!-- Tiny Shaula star icon -->
-  <path d="M 16 6.5 L 17 11 L 21.5 12 L 17 13 L 16 17.5 L 15 13 L 10.5 12 L 15 11 Z" fill="#F97316"/>
-  <text x="54" y="15.5" fill="#E2E8F0" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="9.5" font-weight="700" text-anchor="middle" letter-spacing="1.1">RE:ZERO</text>
-  <text x="131" y="15.5" fill="#C084FC" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="9.5" font-weight="700" text-anchor="middle" letter-spacing="1.4">SHAULA</text>
-</svg>
