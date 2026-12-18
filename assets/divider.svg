@@ -1,27 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 24" width="600" height="24">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 32" width="600" height="32">
   <defs>
-    <linearGradient id="lineL" x1="0%" y1="50%" x2="100%" y2="50%">
-      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0"/>
-      <stop offset="70%" stop-color="#7c3aed" stop-opacity="0.35"/>
-      <stop offset="100%" stop-color="#c084fc" stop-opacity="0.65"/>
+    <linearGradient id="l" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#E8A15C" stop-opacity="0"/>
+      <stop offset="70%" stop-color="#E8A15C" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#F5D39A" stop-opacity="0.75"/>
     </linearGradient>
-    <linearGradient id="lineR" x1="0%" y1="50%" x2="100%" y2="50%">
-      <stop offset="0%" stop-color="#c084fc" stop-opacity="0.65"/>
-      <stop offset="30%" stop-color="#7c3aed" stop-opacity="0.35"/>
-      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/>
+    <linearGradient id="r" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#F5D39A" stop-opacity="0.75"/>
+      <stop offset="30%" stop-color="#E8A15C" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#E8A15C" stop-opacity="0"/>
     </linearGradient>
   </defs>
-
-  <!-- Hairline fading dividers -->
-  <line x1="20" y1="12" x2="278" y2="12" stroke="url(#lineL)" stroke-width="1"/>
-  <line x1="322" y1="12" x2="580" y2="12" stroke="url(#lineR)" stroke-width="1"/>
-
-  <!-- Delicate flanking dots (Lesath / Scorpius stinger pair) -->
-  <circle cx="285" cy="12" r="1.2" fill="#a855f7" opacity="0.7"/>
-  <circle cx="315" cy="12" r="1.2" fill="#a855f7" opacity="0.7"/>
-
-  <!-- Shaula Star (crisp 4-point primary + subtle 4-point diagonal) -->
-  <path d="M 300 3.5 L 301.4 10.6 L 308.5 12 L 301.4 13.4 L 300 20.5 L 298.6 13.4 L 291.5 12 L 298.6 10.6 Z" fill="#e9d5ff" opacity="0.92"/>
-  <path d="M 296 8 L 300 11 L 304 8 L 301 12 L 304 16 L 300 13 L 296 16 L 299 12 Z" fill="#c084fc" opacity="0.55"/>
-  <circle cx="300" cy="12" r="1.5" fill="#ffffff"/>
+  <line x1="20" y1="16" x2="268" y2="16" stroke="url(#l)" stroke-width="1"/>
+  <line x1="332" y1="16" x2="580" y2="16" stroke="url(#r)" stroke-width="1"/>
+  <path d="M272,16 l3,-3 l3,3 l-3,3 z M322,16 l3,-3 l3,3 l-3,3 z" fill="#F4A6B8" opacity="0.8"/>
+  <!-- círculo mágico (o anel externo gira devagar) -->
+  <g transform="translate(300,16)" fill="none">
+    <g stroke="#E8A15C" stroke-width="1" opacity="0.85">
+      <circle r="13" stroke-dasharray="3 2.2"/>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="24s" repeatCount="indefinite"/>
+    </g>
+    <circle r="9.5" stroke="#F5D39A" stroke-width="0.8" opacity="0.7"/>
+    <path d="M0,-7.5 L6.5,3.75 L-6.5,3.75 Z M0,7.5 L-6.5,-3.75 L6.5,-3.75 Z" stroke="#F4A6B8" stroke-width="0.9"/>
+    <circle r="1.6" fill="#F7EBD3"/>
+  </g>
 </svg>
