@@ -30,7 +30,7 @@ I work across multiple stacks — from low-level **C/C++** and **Go** to **Pytho
 | [**RookRules**](https://github.com/hanrri/RookRules) | MIT-licensed chess rules engine in pure Python — legal move generation validated with Perft, FEN/EPD, SAN/UCI and PGN — built to replace `python-chess` (GPL). |
 | [**Grafos**](https://github.com/hanrri/Grafos) | Object-oriented graph library in C++17 with a terminal UI: BFS/DFS, Dijkstra, Kosaraju, bipartiteness, and a Chinese Postman Problem solver. |
 | [**riscv-stopwords-filter**](https://github.com/hanrri/riscv-stopwords-filter) | Stopword filter implemented in both C++ and RISC-V Assembly, with a Python (Tkinter) pipeline that validates both outputs match. |
-| [**hanrri-modpack**](https://github.com/hanrri/hanrri-modpack) | Minecraft 1.21.1 NeoForge modpack (tech & adventure) distributed with `packwiz` for automatic updates through Prism Launcher. |
+| [**Priestella**](https://github.com/hanrri/priestella) | Minecraft 1.21.1 NeoForge modpack (tech & adventure) distributed with `packwiz` for automatic updates through Prism Launcher. |
 
 <br />
 <div align="center"><img src="./assets/divider.svg" alt="" width="75%" /></div>
