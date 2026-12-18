@@ -81,7 +81,8 @@ I work across multiple stacks — from low-level **C/C++** and **Go** to **Pytho
 
 <div align="center">
   <a href="https://www.linkedin.com/in/hanrrikleber/" target="_blank"><img src="./assets/badge-linkedin.svg" alt="LinkedIn" height="28" /></a>&nbsp;
-  <a href="https://www.instagram.com/hanrrikleber/" target="_blank"><img src="https://img.shields.io/badge/Instagram-120D1D?style=for-the-badge&logo=instagram&logoColor=F97316" alt="Instagram" height="28" /></a>
+  <a href="https://www.instagram.com/hanrrikleber/" target="_blank"><img src="https://img.shields.io/badge/Instagram-120D1D?style=for-the-badge&logo=instagram&logoColor=F97316" alt="Instagram" height="28" /></a>&nbsp;
+  <a href="mailto:hanrriklebersilva@gmail.com"><img src="https://img.shields.io/badge/Gmail-120D1D?style=for-the-badge&logo=gmail&logoColor=EF4444" alt="Gmail" height="28" /></a>
 </div>
 
 <br />
