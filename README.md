@@ -15,7 +15,7 @@ I write most of my code in **C++** and **Python**, and have also worked with **C
 
 | Core Competencies | Focus & Beyond Code |
 | :--- | :--- |
-| **Competitive Programming & Algorithms**<br>Data structures, graph algorithms and contest problem solving in C++. | **Homelab & Self-Hosting**<br>A Debian home server with Docker and Tailscale, running personal services and game servers. |
+| **Competitive Programming & Algorithms**<br>Data structures, graph algorithms and contest problem solving in C++ on [Codeforces](https://codeforces.com/profile/hanrriK). | **Homelab & Self-Hosting**<br>A Debian home server with Docker and Tailscale, running personal services and game servers. |
 | **Software Development**<br>Libraries, desktop apps and CLI tools in Python and C++, with tests and validation (e.g. Perft for chess move generation). | **Systems & Tooling**<br>Daily driving Arch Linux with the niri Wayland compositor, versioned dotfiles and shell automation. |
 | **Computer Architecture**<br>Low-level programming in RISC-V Assembly, checked against reference implementations in C++. | **Offline**<br>Chess, reading, anime and light novels. |
 
@@ -72,6 +72,7 @@ I write most of my code in **C++** and **Python**, and have also worked with **C
 
 <div align="center">
   <a href="https://www.linkedin.com/in/hanrrikleber/" target="_blank"><img src="./assets/badge-linkedin.svg" alt="LinkedIn" height="28" /></a>&nbsp;
+  <a href="https://codeforces.com/profile/hanrriK" target="_blank"><img src="https://img.shields.io/badge/Codeforces-1C1610?style=for-the-badge&logo=codeforces&logoColor=F5D39A" alt="Codeforces" height="28" /></a>&nbsp;
   <a href="mailto:hanrriklebersilva@gmail.com"><img src="https://img.shields.io/badge/Gmail-1C1610?style=for-the-badge&logo=gmail&logoColor=F4A6B8" alt="Gmail" height="28" /></a>
 </div>
 
