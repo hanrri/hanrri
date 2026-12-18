@@ -5,7 +5,7 @@
 </div>
 
 <br />
-<div align="center"><img src="./assets/divider-shaula.svg" alt="" width="75%" /></div>
+<div align="center"><img src="./assets/divider.svg" alt="" width="75%" /></div>
 
 ### About Me
 
@@ -20,7 +20,19 @@ I work across multiple stacks — from low-level **C/C++** and **Go** to **Pytho
 | **Problem Solving & Architecture**<br>Writing clean, maintainable code and breaking down complex technical challenges. | **Offline**<br>Chess, reading, anime, manga, and light novels. |
 
 <br />
-<div align="center"><img src="./assets/divider-shaula.svg" alt="" width="75%" /></div>
+<div align="center"><img src="./assets/divider.svg" alt="" width="75%" /></div>
+
+### Featured Projects
+
+| Project | About |
+| :--- | :--- |
+| [**RookRules**](https://github.com/hanrri/RookRules) | MIT-licensed chess rules engine in pure Python — legal move generation validated with Perft, FEN/EPD, SAN/UCI and PGN — built to replace `python-chess` (GPL). |
+| [**Grafos**](https://github.com/hanrri/Grafos) | Object-oriented graph library in C++17 with a terminal UI: BFS/DFS, Dijkstra, Kosaraju, bipartiteness, and a Chinese Postman Problem solver. |
+| [**riscv-stopwords-filter**](https://github.com/hanrri/riscv-stopwords-filter) | Stopword filter implemented in both C++ and RISC-V Assembly, with a Python (Tkinter) pipeline that validates both outputs match. |
+| [**hanrri-modpack**](https://github.com/hanrri/hanrri-modpack) | Minecraft 1.21.1 NeoForge modpack (tech & adventure) distributed with `packwiz` for automatic updates through Prism Launcher. |
+
+<br />
+<div align="center"><img src="./assets/divider.svg" alt="" width="75%" /></div>
 
 ### Tech Stack
 
@@ -40,37 +52,48 @@ I work across multiple stacks — from low-level **C/C++** and **Go** to **Pytho
 </div>
 
 <br />
-<div align="center"><img src="./assets/divider-shaula.svg" alt="" width="75%" /></div>
+<div align="center"><img src="./assets/divider.svg" alt="" width="75%" /></div>
 
 ### GitHub Stats
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=hanrri&show_icons=true&hide_border=true&bg_color=00000000&title_color=C084FC&icon_color=F97316&text_color=E2E8F0&ring_color=A855F7" alt="hanrri's GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hanrri&layout=compact&hide_border=true&bg_color=00000000&title_color=C084FC&text_color=E2E8F0" alt="hanrri's Top Languages" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=hanrri&show_icons=true&hide_border=true&bg_color=00000000&title_color=C084FC&icon_color=F97316&text_color=E2E8F0&ring_color=A855F7" />
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=hanrri&show_icons=true&hide_border=true&bg_color=00000000&title_color=7C3AED&icon_color=EA580C&text_color=1F2937&ring_color=A855F7" alt="hanrri's GitHub Stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=hanrri&layout=compact&hide_border=true&bg_color=00000000&title_color=C084FC&text_color=E2E8F0" />
+    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hanrri&layout=compact&hide_border=true&bg_color=00000000&title_color=7C3AED&text_color=1F2937" alt="hanrri's Top Languages" />
+  </picture>
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=hanrri&hide_border=true&background=00000000&stroke=3B1D5E&ring=F97316&fire=EF4444&currStreakNum=F8FAFC&sideNums=E2E8F0&currStreakLabel=C084FC&sideLabels=C084FC&dates=94A3B8" alt="GitHub Streak" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=hanrri&hide_border=true&background=00000000&stroke=3B1D5E&ring=F97316&fire=EF4444&currStreakNum=F8FAFC&sideNums=E2E8F0&currStreakLabel=C084FC&sideLabels=C084FC&dates=94A3B8" />
+    <img src="https://streak-stats.demolab.com?user=hanrri&hide_border=true&background=00000000&stroke=DDD6FE&ring=F97316&fire=EF4444&currStreakNum=111827&sideNums=1F2937&currStreakLabel=7C3AED&sideLabels=7C3AED&dates=4B5563" alt="GitHub Streak" />
+  </picture>
 </div>
 
 <br />
-<div align="center"><img src="./assets/divider-shaula.svg" alt="" width="75%" /></div>
+<div align="center"><img src="./assets/divider.svg" alt="" width="75%" /></div>
 
 ### Contribution Snake
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/hanrri/hanrri/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hanrri/hanrri/output/github-contribution-grid-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/hanrri/hanrri/output/github-contribution-grid-snake-light.svg" alt="Contribution Snake" width="100%" />
+  </picture>
 </div>
 
 <br />
-<div align="center"><img src="./assets/divider-shaula.svg" alt="" width="75%" /></div>
+<div align="center"><img src="./assets/divider.svg" alt="" width="75%" /></div>
 
 ### Connect
 
 <div align="center">
   <a href="https://www.linkedin.com/in/hanrrikleber/" target="_blank"><img src="./assets/badge-linkedin.svg" alt="LinkedIn" height="28" /></a>&nbsp;
-  <a href="https://www.instagram.com/hanrrikleber/" target="_blank"><img src="https://img.shields.io/badge/Instagram-120D1D?style=for-the-badge&logo=instagram&logoColor=F97316" alt="Instagram" height="28" /></a>&nbsp;
-  <a href="mailto:hanrriklebersilva@gmail.com"><img src="https://img.shields.io/badge/Gmail-120D1D?style=for-the-badge&logo=gmail&logoColor=EF4444" alt="Gmail" height="28" /></a>
+  <a href="https://www.instagram.com/hanrrikleber/" target="_blank"><img src="https://img.shields.io/badge/Instagram-120D1D?style=for-the-badge&logo=instagram&logoColor=F97316" alt="Instagram" height="28" /></a>
 </div>
 
 <br />
