@@ -15,10 +15,10 @@ QUERY = """query($login: String!) { user(login: $login) { contributionsCollectio
 
 LEVELS = ["NONE", "FIRST_QUARTILE", "SECOND_QUARTILE", "THIRD_QUARTILE", "FOURTH_QUARTILE"]
 THEMES = {
-    "dark": {"cells": ["#1a1428", "#4c1d95", "#7c3aed", "#c084fc", "#f97316"],
-             "text": "#94a3b8", "accent": "#c084fc"},
-    "light": {"cells": ["#ede9fe", "#c4b5fd", "#a78bfa", "#7c3aed", "#f97316"],
-              "text": "#4b5563", "accent": "#7c3aed"},
+    "dark": {"cells": ["#211a12", "#5a3d1e", "#9a6532", "#e8a15c", "#f4a6b8"],
+             "text": "#bfa98a", "accent": "#e8a15c"},
+    "light": {"cells": ["#f6eee0", "#f0d3a6", "#e8a15c", "#b26b2a", "#d9708a"],
+              "text": "#7a6247", "accent": "#b26b2a"},
 }
 CELL, GAP, LEFT, TOP = 11, 3, 30, 22
 MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()

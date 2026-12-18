@@ -1,7 +1,9 @@
 <div align="center">
   <img src="./assets/header.png" alt="hanrri" width="580" />
   <br />
-  <a href="https://github.com/hanrri"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3000&pause=1200&color=C084FC&center=true&vCenter=true&width=600&lines=Competitive+Programming+%E2%80%A2+Systems+%26+Linux;Software+Development+%E2%80%A2+Homelab+%26+Self-Hosting;Arch+Linux+%E2%80%A2+Chess+%E2%80%A2+Anime%2C+Manga+%26+Light+Novels" alt="Typing SVG" /></a>
+  <a href="https://github.com/hanrri"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3000&pause=1200&color=E8A15C&center=true&vCenter=true&width=600&lines=Competitive+Programming+%E2%80%A2+Systems+%26+Linux;Software+Development+%E2%80%A2+Homelab+%26+Self-Hosting;Arch+Linux+%E2%80%A2+Chess+%E2%80%A2+Anime%2C+Manga+%26+Light+Novels;Wrong+Answer+%E2%86%92+Return+by+Death+%E2%86%92+Accepted" alt="Typing SVG" /></a>
+  <br />
+  <img src="./assets/badge-beatrice.svg" alt="Contracted Spirit: Beatrice" height="24" />
 </div>
 
 <br />
@@ -23,6 +25,7 @@ I work across multiple stacks — from low-level **C/C++** and **Go** to **Pytho
 <div align="center"><img src="./assets/divider.svg" alt="" width="75%" /></div>
 
 ### Featured Projects
+<sub>✦ <i>Pleiades Watchtower Archive</i></sub>
 
 | Project | About |
 | :--- | :--- |
@@ -35,19 +38,20 @@ I work across multiple stacks — from low-level **C/C++** and **Go** to **Pytho
 <div align="center"><img src="./assets/divider.svg" alt="" width="75%" /></div>
 
 ### Tech Stack
+<sub>✦ <i>Divine Protections</i></sub>
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-120D1D?style=for-the-badge&logo=python&logoColor=F97316)
-![C++](https://img.shields.io/badge/C%2B%2B-120D1D?style=for-the-badge&logo=cplusplus&logoColor=A855F7)
-![C](https://img.shields.io/badge/C-120D1D?style=for-the-badge&logo=c&logoColor=C084FC)
-![Go](https://img.shields.io/badge/Go-120D1D?style=for-the-badge&logo=go&logoColor=38BDF8)
-![Java](https://img.shields.io/badge/Java-120D1D?style=for-the-badge&logo=openjdk&logoColor=EF4444)
-![JavaScript](https://img.shields.io/badge/JavaScript-120D1D?style=for-the-badge&logo=javascript&logoColor=FACC15)
-![TypeScript](https://img.shields.io/badge/TypeScript-120D1D?style=for-the-badge&logo=typescript&logoColor=60A5FA)
-![React](https://img.shields.io/badge/React-120D1D?style=for-the-badge&logo=react&logoColor=38BDF8)
-![Git](https://img.shields.io/badge/Git-120D1D?style=for-the-badge&logo=git&logoColor=F97316)
-![Arch Linux](https://img.shields.io/badge/Arch%20Linux-120D1D?style=for-the-badge&logo=archlinux&logoColor=A855F7)
+![Python](https://img.shields.io/badge/Python-1C1610?style=for-the-badge&logo=python&logoColor=E8A15C)
+![C++](https://img.shields.io/badge/C%2B%2B-1C1610?style=for-the-badge&logo=cplusplus&logoColor=F4A6B8)
+![C](https://img.shields.io/badge/C-1C1610?style=for-the-badge&logo=c&logoColor=F5D39A)
+![Go](https://img.shields.io/badge/Go-1C1610?style=for-the-badge&logo=go&logoColor=F7EBD3)
+![Java](https://img.shields.io/badge/Java-1C1610?style=for-the-badge&logo=openjdk&logoColor=F4A6B8)
+![JavaScript](https://img.shields.io/badge/JavaScript-1C1610?style=for-the-badge&logo=javascript&logoColor=F5D39A)
+![TypeScript](https://img.shields.io/badge/TypeScript-1C1610?style=for-the-badge&logo=typescript&logoColor=F7EBD3)
+![React](https://img.shields.io/badge/React-1C1610?style=for-the-badge&logo=react&logoColor=F7EBD3)
+![Git](https://img.shields.io/badge/Git-1C1610?style=for-the-badge&logo=git&logoColor=E8A15C)
+![Arch Linux](https://img.shields.io/badge/Arch%20Linux-1C1610?style=for-the-badge&logo=archlinux&logoColor=F4A6B8)
 
 </div>
 
@@ -55,22 +59,23 @@ I work across multiple stacks — from low-level **C/C++** and **Go** to **Pytho
 <div align="center"><img src="./assets/divider.svg" alt="" width="75%" /></div>
 
 ### GitHub Stats
+<sub>✦ <i>Checkpoints</i></sub>
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=hanrri&show_icons=true&hide_border=true&bg_color=00000000&title_color=C084FC&icon_color=F97316&text_color=E2E8F0&ring_color=A855F7" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=hanrri&show_icons=true&hide_border=true&bg_color=00000000&title_color=7C3AED&icon_color=EA580C&text_color=1F2937&ring_color=A855F7" alt="hanrri's GitHub Stats" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=hanrri&show_icons=true&hide_border=true&bg_color=00000000&title_color=E8A15C&icon_color=F4A6B8&text_color=F7EBD3&ring_color=E8A15C" />
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=hanrri&show_icons=true&hide_border=true&bg_color=00000000&title_color=B26B2A&icon_color=D9708A&text_color=3B2A1A&ring_color=E8A15C" alt="hanrri's GitHub Stats" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=hanrri&layout=compact&hide_border=true&bg_color=00000000&title_color=C084FC&text_color=E2E8F0" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hanrri&layout=compact&hide_border=true&bg_color=00000000&title_color=7C3AED&text_color=1F2937" alt="hanrri's Top Languages" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=hanrri&layout=compact&hide_border=true&bg_color=00000000&title_color=E8A15C&text_color=F7EBD3" />
+    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hanrri&layout=compact&hide_border=true&bg_color=00000000&title_color=B26B2A&text_color=3B2A1A" alt="hanrri's Top Languages" />
   </picture>
 </div>
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=hanrri&hide_border=true&background=00000000&stroke=3B1D5E&ring=F97316&fire=EF4444&currStreakNum=F8FAFC&sideNums=E2E8F0&currStreakLabel=C084FC&sideLabels=C084FC&dates=94A3B8" />
-    <img src="https://streak-stats.demolab.com?user=hanrri&hide_border=true&background=00000000&stroke=DDD6FE&ring=F97316&fire=EF4444&currStreakNum=111827&sideNums=1F2937&currStreakLabel=7C3AED&sideLabels=7C3AED&dates=4B5563" alt="GitHub Streak" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=hanrri&hide_border=true&background=00000000&stroke=4A3A26&ring=E8A15C&fire=F4A6B8&currStreakNum=F7EBD3&sideNums=F7EBD3&currStreakLabel=E8A15C&sideLabels=E8A15C&dates=BFA98A" />
+    <img src="https://streak-stats.demolab.com?user=hanrri&hide_border=true&background=00000000&stroke=F0D3A6&ring=E8A15C&fire=F4A6B8&currStreakNum=3B2A1A&sideNums=3B2A1A&currStreakLabel=B26B2A&sideLabels=B26B2A&dates=7A6247" alt="GitHub Streak" />
   </picture>
 </div>
 
@@ -78,6 +83,7 @@ I work across multiple stacks — from low-level **C/C++** and **Go** to **Pytho
 <div align="center"><img src="./assets/divider.svg" alt="" width="75%" /></div>
 
 ### Contributions
+<sub>✦ <i>Gospel Entries</i></sub>
 
 <div align="center">
   <picture>
@@ -90,12 +96,30 @@ I work across multiple stacks — from low-level **C/C++** and **Go** to **Pytho
 <div align="center"><img src="./assets/divider.svg" alt="" width="75%" /></div>
 
 ### Connect
+<sub>✦ <i>Form a Contract</i></sub>
 
 <div align="center">
   <a href="https://www.linkedin.com/in/hanrrikleber/" target="_blank"><img src="./assets/badge-linkedin.svg" alt="LinkedIn" height="28" /></a>&nbsp;
-  <a href="https://www.instagram.com/hanrrikleber/" target="_blank"><img src="https://img.shields.io/badge/Instagram-120D1D?style=for-the-badge&logo=instagram&logoColor=F97316" alt="Instagram" height="28" /></a>&nbsp;
-  <a href="mailto:hanrriklebersilva@gmail.com"><img src="https://img.shields.io/badge/Gmail-120D1D?style=for-the-badge&logo=gmail&logoColor=EF4444" alt="Gmail" height="28" /></a>
+  <a href="https://www.instagram.com/hanrrikleber/" target="_blank"><img src="https://img.shields.io/badge/Instagram-1C1610?style=for-the-badge&logo=instagram&logoColor=E8A15C" alt="Instagram" height="28" /></a>&nbsp;
+  <a href="mailto:hanrriklebersilva@gmail.com"><img src="https://img.shields.io/badge/Gmail-1C1610?style=for-the-badge&logo=gmail&logoColor=F4A6B8" alt="Gmail" height="28" /></a>
 </div>
+
+<br />
+
+<details>
+<summary><b>Return by Death log</b> <sub>(click to open)</sub></summary>
+<br />
+
+| Loop | Checkpoint |
+| :---: | :--- |
+| 01 | Started from zero on Arch Linux, then rebuilt the whole desktop around the niri compositor. |
+| 02 | Needed chess rules without GPL, so wrote [RookRules](https://github.com/hanrri/RookRules) from scratch and validated it with Perft. |
+| 03 | A graph theory class turned into a full C++17 graph library and a Chinese Postman solver. |
+| 04 | Wrote the same filter twice, in C++ and in RISC-V Assembly, until both outputs matched. |
+| 05 | Built a Minecraft modpack to play with friends. |
+| 06 | No microphone? Turned a phone into one over USB debugging. |
+
+</details>
 
 <br />
 
