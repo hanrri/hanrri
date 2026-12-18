@@ -77,6 +77,18 @@ I work across multiple stacks — from low-level **C/C++** and **Go** to **Pytho
 <br />
 <div align="center"><img src="./assets/divider.svg" alt="" width="75%" /></div>
 
+### Contributions
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hanrri/hanrri/output/contribution-grid-dark.svg" />
+    <img src="https://raw.githubusercontent.com/hanrri/hanrri/output/contribution-grid-light.svg" alt="Contribution grid" width="100%" />
+  </picture>
+</div>
+
+<br />
+<div align="center"><img src="./assets/divider.svg" alt="" width="75%" /></div>
+
 ### Connect
 
 <div align="center">
