@@ -2,8 +2,6 @@
   <img src="./assets/header.png" alt="hanrri" width="580" />
   <br />
   <a href="https://github.com/hanrri"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3000&pause=1200&color=C084FC&center=true&vCenter=true&width=600&lines=Competitive+Programming+%E2%80%A2+Systems+%26+Linux;Software+Development+%E2%80%A2+Homelab+%26+Self-Hosting;Arch+Linux+%E2%80%A2+Chess+%E2%80%A2+Anime%2C+Manga+%26+Light+Novels" alt="Typing SVG" /></a>
-  <br />
-  <img src="./assets/badge-shaula.svg" alt="Re:Zero | Shaula" height="24" />
 </div>
 
 <br />
