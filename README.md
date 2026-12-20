@@ -15,7 +15,7 @@ I write most of my code in **C++** and **Python**, and have also worked with **C
 
 | Core Competencies | Focus & Beyond Code |
 | :--- | :--- |
-| **Competitive Programming & Algorithms**<br>Data structures, graph algorithms and contest problem solving in C++ on [Codeforces](https://codeforces.com/profile/hanrriK). | **Homelab & Self-Hosting**<br>A Debian home server with Docker and Tailscale, running personal services and game servers. |
+| **Competitive Programming & Algorithms**<br>Data structures, graph algorithms and contest problem solving in C++: [solutions](https://github.com/hanrri/competitive-programming) · [Codeforces](https://codeforces.com/profile/hanrriK). | **Homelab & Self-Hosting**<br>A Debian home server with Docker and Tailscale, running personal services and game servers. |
 | **Software Development**<br>Libraries, desktop apps and CLI tools in Python and C++, with tests and validation (e.g. Perft for chess move generation). | **Systems & Tooling**<br>Daily driving Arch Linux with the niri Wayland compositor, versioned dotfiles and shell automation. |
 | **Computer Architecture**<br>Low-level programming in RISC-V Assembly, checked against reference implementations in C++. | **Offline**<br>Chess, reading, anime and light novels. |
 
