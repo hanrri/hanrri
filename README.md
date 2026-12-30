@@ -68,22 +68,11 @@ I write most of my code in **C++** and **Python**, and have also worked with **C
 <br />
 <div align="center"><img src="./assets/divider.svg" alt="" width="75%" /></div>
 
-### Codeforces
-
-<div align="center">
-  <a href="https://codeforces.com/profile/hanrriK" target="_blank">
-    <img src="https://codeforces-readme-stats.vercel.app/api/card?username=hanrriK&bg_color=1C1610&title_color=E8A15C&text_color=F7EBD3&icon_color=F5D39A" alt="Codeforces Stats — hanrriK" />
-  </a>
-</div>
-
-<br />
-<div align="center"><img src="./assets/divider.svg" alt="" width="75%" /></div>
-
 ### Connect
 
 <div align="center">
   <a href="https://www.linkedin.com/in/hanrrikleber/" target="_blank"><img src="./assets/badge-linkedin.svg" alt="LinkedIn" height="28" /></a>&nbsp;
-  <a href="https://codeforces.com/profile/hanrriK" target="_blank"><img src="https://img.shields.io/badge/Codeforces-1C1610?style=for-the-badge&logo=codeforces&logoColor=F5D39A" alt="Codeforces" height="28" /></a>&nbsp;
+  <a href="https://codeforces.com/profile/hanrriK" target="_blank"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcodeforces.com%2Fapi%2Fuser.info%3Fhandles%3DhanrriK&query=%24.result%5B0%5D.rating&label=Codeforces&style=for-the-badge&logo=codeforces&logoColor=F5D39A&labelColor=1C1610&color=1C1610&cacheSeconds=21600" alt="Codeforces rating" height="28" /></a>&nbsp;
   <a href="mailto:hanrriklebersilva@gmail.com"><img src="https://img.shields.io/badge/Gmail-1C1610?style=for-the-badge&logo=gmail&logoColor=F4A6B8" alt="Gmail" height="28" /></a>
 </div>
 
